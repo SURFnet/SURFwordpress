@@ -40,6 +40,8 @@
 			"textDecoration" : false,
 			"textTransform" : false,
 			"dropCap" : false,
+			"textShadow" : false,
+			"defaultTextShadowPresets" : false,
 			"fontSizes" : [],
 			"fontFamilies" : []
 		},
@@ -48,6 +50,9 @@
 			"radius" : false,
 			"style" : false,
 			"width" : false
+		},
+		"shadow" : {
+			"defaultPresets" : false
 		},
 		"blocks" : {
 			"core/button" : {
