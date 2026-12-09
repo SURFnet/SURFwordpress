@@ -84,6 +84,9 @@ class ConfigHooks
 		add_filter( 'xmlrpc_enabled', '__return_false' );
 		add_filter( 'xmlrpc_methods', fn() => [] );
 
+		// Disable the /random/ redirect (WP 7.2+). The rewrite rules are flushed on the next theme update.
+		add_filter( 'wp_enable_random_content_redirect', '__return_false' );
+
 		/* Control automatic WP Core updates */
 		add_filter( 'allow_dev_auto_core_updates', '__return_false' );          // Disable development updates
 		add_filter( 'allow_minor_auto_core_updates', '__return_true' );         // Enable minor updates
