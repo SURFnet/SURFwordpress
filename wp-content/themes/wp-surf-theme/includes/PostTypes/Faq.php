@@ -28,6 +28,10 @@ class Faq extends BasePost
 
 	protected static string $postType = 'surf-faq';
 
+	public const ARCHIVE_ITEM_TERMS_TAGS       = 'tags';
+	public const ARCHIVE_ITEM_TERMS_CATEGORIES = 'categories';
+	public const ARCHIVE_ITEM_TERMS_NONE       = 'none';
+
 	/**
 	 * @return string[]
 	 */
@@ -76,6 +80,42 @@ class Faq extends BasePost
 	public static function getTagTaxonomy(): string
 	{
 		return FaqTag::getName();
+	}
+
+	/**
+	 * Which terms are shown below the title of a FAQ item on the archive.
+	 * Defaults to tags, so sites that don't save the setting keep their current output.
+	 * @return string
+	 */
+	public static function getArchiveItemTerms(): string
+	{
+		$value = get_option( 'options_faq_archive_item_terms', '' );
+		$valid = [
+			static::ARCHIVE_ITEM_TERMS_TAGS,
+			static::ARCHIVE_ITEM_TERMS_CATEGORIES,
+			static::ARCHIVE_ITEM_TERMS_NONE,
+		];
+		if ( !in_array( $value, $valid, true ) ) {
+			return static::ARCHIVE_ITEM_TERMS_TAGS;
+		}
+
+		return $value;
+	}
+
+	/**
+	 * @return bool
+	 */
+	public static function showCategoriesOnArchiveItem(): bool
+	{
+		return static::getArchiveItemTerms() === static::ARCHIVE_ITEM_TERMS_CATEGORIES;
+	}
+
+	/**
+	 * @return bool
+	 */
+	public static function showTagsOnArchiveItem(): bool
+	{
+		return static::getArchiveItemTerms() === static::ARCHIVE_ITEM_TERMS_TAGS;
 	}
 
 	/**
@@ -359,6 +399,19 @@ class Faq extends BasePost
 					'type'         => 'true_false',
 					'ui'           => true,
 					'instructions' => _x( 'Hide the main category label on the archive page.', 'admin', 'wp-surf-theme' ),
+				],
+				[
+					'key'           => 'faq_field_faq_archive_item_terms',
+					'name'          => 'faq_archive_item_terms',
+					'label'         => _x( 'Terms on archive items', 'admin', 'wp-surf-theme' ),
+					'type'          => 'select',
+					'default_value' => self::ARCHIVE_ITEM_TERMS_TAGS,
+					'choices'       => [
+						self::ARCHIVE_ITEM_TERMS_TAGS       => _x( 'Tags', 'admin', 'wp-surf-theme' ),
+						self::ARCHIVE_ITEM_TERMS_CATEGORIES => _x( 'Categories', 'admin', 'wp-surf-theme' ),
+						self::ARCHIVE_ITEM_TERMS_NONE       => _x( 'None', 'admin', 'wp-surf-theme' ),
+					],
+					'instructions'  => _x( 'Which terms are shown below the title of each FAQ on the archive page. Categories follow the "Show parent categories" setting.', 'admin', 'wp-surf-theme' ),
 				],
 				[
 					'key'           => 'faq_field_faq_archive_posts_per_page',
