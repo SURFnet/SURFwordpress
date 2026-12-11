@@ -10,7 +10,11 @@
 
 	$postID = $vacancy->ID();
 	$termID = $vacancy->getPrimaryCategoryId($postID);
-	$primaryCategory = VacancyCategory::find($termID);
+	// A vacancy without a category has no primary category to show.
+	$primaryCategory = null;
+	if ( $termID ) {
+		$primaryCategory = VacancyCategory::find($termID);
+	}
 @endphp
 
 @extends('layouts.app')
@@ -30,17 +34,12 @@
 				@endphp
 			</header>
 			<ul class="entry__meta">
-				<li class="entry__meta-category">
-					<x-icon icon="tag" sprite="global"/>
-					@if($primaryCategory)
-						@php $showClosingATag = true; @endphp
-						<a href="{{ $primaryCategory->link() }}">
-							@endif
-							{{ $primaryCategory->name }}
-							@if($showClosingATag ?? false)
-						</a>
-					@endif
-				</li>
+				@if($primaryCategory)
+					<li class="entry__meta-category">
+						<x-icon icon="tag" sprite="global"/>
+						<a href="{{ $primaryCategory->link() }}">{{ $primaryCategory->name }}</a>
+					</li>
+				@endif
 				@if($vacancy->getPrimaryHoursName($postID))
 					<li>
 						<x-icon icon="clock" sprite="global"/>
