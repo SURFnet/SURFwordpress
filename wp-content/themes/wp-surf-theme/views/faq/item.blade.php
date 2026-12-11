@@ -40,8 +40,7 @@
 	</x-heading>
 	@if( Faq::showCategoriesOnArchiveItem() )
 		<x-category-list prefix="faq"
-						 :list="$faq->categories()"
-						 :withParents="FaqCategory::shouldShowParents()"/>
+						 :list="$faq->categories()"/>
 	@elseif( Faq::showTagsOnArchiveItem() )
 		<x-category-list prefix="faq"
 						 :list="$faq->getTags()"/>

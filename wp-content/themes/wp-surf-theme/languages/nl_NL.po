@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: WP SURF Theme\n"
-"POT-Creation-Date: 2026-10-29 14:17+0100\n"
-"PO-Revision-Date: 2026-10-29 14:30+0100\n"
+"POT-Creation-Date: 2026-12-11 12:13+0100\n"
+"PO-Revision-Date: 2026-12-11 12:13+0100\n"
 "Last-Translator: Saskia Bouten <saskia@van-ons.nl>\n"
 "Language-Team: SURF B.V. <info@surf.nl>\n"
 "Language: nl_NL\n"
@@ -143,7 +143,7 @@ msgid "Category"
 msgstr "Categorie"
 
 #: views/agenda/archive.blade.php:57 views/agenda/item.blade.php:37
-#: views/vacancy/single.blade.php:68
+#: views/vacancy/single.blade.php:67
 msgid "Location"
 msgstr "Locatie"
 
@@ -162,7 +162,7 @@ msgstr "Gerelateerde evenementen"
 #: views/agenda/single.blade.php:116 views/asset/single.blade.php:93
 #: views/download/single.blade.php:81 views/home.blade.php:98
 #: views/parts/content-page.blade.php:48 views/parts/content.blade.php:37
-#: views/post/single.blade.php:83 views/vacancy/single.blade.php:129
+#: views/post/single.blade.php:83 views/vacancy/single.blade.php:128
 msgctxt "admin"
 msgid "Edit"
 msgstr "Bewerken"
@@ -182,11 +182,11 @@ msgstr "Geüpdatet op"
 msgid "No asset items have been found."
 msgstr "Geen assets gevonden."
 
-#: views/asset/pagination.blade.php:17
+#: views/asset/pagination.blade.php:17 views/blocks/roadmap.blade.php:42
 msgid "Previous"
 msgstr "Vorige"
 
-#: views/asset/pagination.blade.php:33
+#: views/asset/pagination.blade.php:33 views/blocks/roadmap.blade.php:45
 msgid "Next"
 msgstr "Volgende"
 
@@ -232,8 +232,8 @@ msgstr "Zoeken"
 msgid "Categories"
 msgstr "Categorieën"
 
-#: views/asset/parts/category-top-menu-children.blade.php:19
-#: views/components/pages/top-menu-sub-toggle.blade.php:3
+#: views/asset/parts/category-top-menu-children.blade.php:16
+#: views/components/pages/top-menu-sub-toggle.blade.php:4
 msgid "Toggle submenu"
 msgstr "Submenu tonen"
 
@@ -275,8 +275,8 @@ msgstr "Deel dit"
 msgid "View item"
 msgstr "Bekijk item"
 
-#: views/blocks/articles.blade.php:44 views/blocks/articles.blade.php:66
-#: views/blocks/articles.blade.php:89
+#: views/blocks/articles.blade.php:48 views/blocks/articles.blade.php:70
+#: views/blocks/articles.blade.php:93
 msgid "Read more articles"
 msgstr "Lees meer artikelen"
 
@@ -387,7 +387,8 @@ msgstr[1] "De categorieën tonen/verbergen"
 msgid "Category: %s"
 msgstr "Categorie: %s"
 
-#: views/components/language-switch.blade.php:22
+#: views/components/language-switch.blade.php:19
+#: views/components/language-switch.blade.php:28
 msgid "Switch language"
 msgstr "Taal aanpassen"
 
@@ -473,7 +474,7 @@ msgstr "Zoek naar een antwoord"
 msgid "Cancel search"
 msgstr "Zoekopdracht annuleren"
 
-#: views/faq/item.blade.php:47 views/search/item.blade.php:44
+#: views/faq/item.blade.php:52 views/search/item.blade.php:44
 msgid "Read more"
 msgstr "Lees meer"
 
@@ -638,23 +639,23 @@ msgstr "Uren"
 msgid "No vacancies were found."
 msgstr "Er werden geen vacatures gevonden."
 
-#: views/vacancy/single.blade.php:72
+#: views/vacancy/single.blade.php:71
 msgid "Degree"
 msgstr "Opleidingsniveau"
 
-#: views/vacancy/single.blade.php:76
+#: views/vacancy/single.blade.php:75
 msgid "Employment"
 msgstr "Dienstverband"
 
-#: views/vacancy/single.blade.php:80
+#: views/vacancy/single.blade.php:79
 msgid "Salary"
 msgstr "Salaris"
 
-#: views/vacancy/single.blade.php:84
+#: views/vacancy/single.blade.php:83
 msgid "Hours per week"
 msgstr "Uren per week"
 
-#: views/vacancy/single.blade.php:88
+#: views/vacancy/single.blade.php:87
 msgid "Deadline"
 msgstr "Deadline"
 
@@ -788,15 +789,11 @@ msgid "Contact persons"
 msgstr "Contactpersonen"
 
 #: includes/Admin/MetaBoxes/CspSettings.php:35 includes/Admin/Pages.php:98
-#| msgctxt "admin"
-#| msgid "Content only"
 msgctxt "admin"
 msgid "Content Security Policy"
 msgstr "Content Security Policy"
 
 #: includes/Admin/MetaBoxes/CspSettings.php:79
-#| msgctxt "plugin"
-#| msgid "CSP Manager"
 msgctxt "admin"
 msgid "CSP Manager plugin"
 msgstr "CSP Manager plugin"
@@ -866,8 +863,6 @@ msgid "Replace"
 msgstr "Vervangen"
 
 #: includes/Admin/MetaBoxes/CspSettings.php:155
-#| msgctxt "admin"
-#| msgid "Source"
 msgctxt "admin"
 msgid "Sources"
 msgstr "Sources"
@@ -972,7 +967,7 @@ msgstr "Button type"
 
 #: includes/Admin/MetaBoxes/MenuItemSettings.php:72
 #: includes/PostTypes/Asset.php:737 includes/PostTypes/Asset.php:1022
-#: languages/_jsx-strings.js:107
+#: includes/PostTypes/Faq.php:412 languages/_jsx-strings.js:107
 msgctxt "admin"
 msgid "None"
 msgstr "Geen"
@@ -1002,8 +997,8 @@ msgstr "Button hover kleur"
 #: includes/Admin/MetaBoxes/ThemeSettings.php:56
 #: includes/Core/Traits/HasLocalizedSettingsPage.php:73
 #: includes/Core/Traits/HasLocalizedSettingsPage.php:89
-#: includes/PostTypes/Agenda.php:318 includes/PostTypes/Asset.php:833
-#: includes/PostTypes/Download.php:179 includes/PostTypes/Faq.php:279
+#: includes/PostTypes/Agenda.php:320 includes/PostTypes/Asset.php:833
+#: includes/PostTypes/Download.php:179 includes/PostTypes/Faq.php:319
 #: includes/PostTypes/Page.php:170 includes/PostTypes/Vacancy.php:564
 #: languages/_jsx-strings.js:38
 msgctxt "admin"
@@ -1931,111 +1926,111 @@ msgstr "Alleen PDF’s kunnen worden geïndexeerd"
 msgid "No file to index"
 msgstr "Geen bestand om te indexeren"
 
-#: includes/Enums/Theme.php:235
+#: includes/Enums/Theme.php:236
 msgid "SURF colors"
 msgstr "SURF-kleuren"
 
-#: includes/Enums/Theme.php:239
+#: includes/Enums/Theme.php:240
 msgctxt "admin"
 msgid "Blue"
 msgstr "Blauw"
 
-#: includes/Enums/Theme.php:244
+#: includes/Enums/Theme.php:245
 msgctxt "admin"
 msgid "Red"
 msgstr "Rood"
 
-#: includes/Enums/Theme.php:249
+#: includes/Enums/Theme.php:250
 msgctxt "admin"
 msgid "Green"
 msgstr "Groen"
 
-#: includes/Enums/Theme.php:254
+#: includes/Enums/Theme.php:255
 msgctxt "admin"
 msgid "Orange"
 msgstr "Oranje"
 
-#: includes/Enums/Theme.php:259
+#: includes/Enums/Theme.php:260
 msgctxt "admin"
 msgid "Purple"
 msgstr "Paars"
 
-#: includes/Enums/Theme.php:266
+#: includes/Enums/Theme.php:267
 msgctxt "admin"
 msgid "5% colors"
 msgstr "5% Kleuren"
 
-#: includes/Enums/Theme.php:270
+#: includes/Enums/Theme.php:271
 msgctxt "admin"
 msgid "Blue 5%"
 msgstr "Blauw 5%"
 
-#: includes/Enums/Theme.php:275
+#: includes/Enums/Theme.php:276
 msgctxt "admin"
 msgid "Red 5%"
 msgstr "Rood 5%"
 
-#: includes/Enums/Theme.php:280
+#: includes/Enums/Theme.php:281
 msgctxt "admin"
 msgid "Green 5%"
 msgstr "Groen 5%"
 
-#: includes/Enums/Theme.php:285
+#: includes/Enums/Theme.php:286
 msgctxt "admin"
 msgid "Orange 5%"
 msgstr "Oranje 5%"
 
-#: includes/Enums/Theme.php:290
+#: includes/Enums/Theme.php:291
 msgctxt "admin"
 msgid "Purple 5%"
 msgstr "Paars 5%"
 
-#: includes/Enums/Theme.php:297
+#: includes/Enums/Theme.php:298
 msgctxt "admin"
 msgid "Neutral colors"
 msgstr "Neutrale kleuren"
 
-#: includes/Enums/Theme.php:301
+#: includes/Enums/Theme.php:302
 msgctxt "admin"
 msgid "Black"
 msgstr "Zwart"
 
-#: includes/Enums/Theme.php:306
+#: includes/Enums/Theme.php:307
 msgctxt "admin"
 msgid "Grey"
 msgstr "Grijs"
 
-#: includes/Enums/Theme.php:311
+#: includes/Enums/Theme.php:312
 msgctxt "admin"
 msgid "White"
 msgstr "Wit"
 
-#: includes/Enums/Theme.php:321
+#: includes/Enums/Theme.php:322
 msgctxt "admin"
 msgid "Powered by colors"
 msgstr "Powered by kleuren"
 
-#: includes/Enums/Theme.php:325 includes/Providers/BlockServiceProvider.php:156
+#: includes/Enums/Theme.php:326 includes/Providers/BlockServiceProvider.php:156
 msgctxt "admin"
 msgid "Primary"
 msgstr "Primair"
 
-#: includes/Enums/Theme.php:330 includes/Providers/BlockServiceProvider.php:162
+#: includes/Enums/Theme.php:331 includes/Providers/BlockServiceProvider.php:162
 msgctxt "admin"
 msgid "Secondary"
 msgstr "Secundair"
 
-#: includes/Enums/Theme.php:335
+#: includes/Enums/Theme.php:336
 msgctxt "admin"
 msgid "Tertiary"
 msgstr "Tertiair"
 
-#: includes/Enums/Theme.php:340
+#: includes/Enums/Theme.php:341
 msgctxt "admin"
 msgid "Quaternary"
 msgstr "Kwartair"
 
-#: includes/Helpers/AttachmentHelper.php:176
+#: includes/Helpers/AttachmentHelper.php:177
 msgctxt "admin"
 msgid ".md (Markdown)"
 msgstr ".md (Markdown)"
@@ -2303,28 +2298,36 @@ msgstr "Volg ons op TikTok"
 #: includes/Hooks/AcfHooks.php:92
 msgctxt "error"
 msgid "Invalid font file type."
-msgstr ""
+msgstr "Ongeldig lettertypebestand."
 
-#: includes/Hooks/ConfigHooks.php:258
+#: includes/Hooks/ConfigHooks.php:264
 msgctxt "rest"
 msgid "Only authenticated users can access the REST API."
 msgstr "Alleen geverifieerde gebruikers hebben toegang tot de REST API."
 
-#: includes/Hooks/ConfigHooks.php:330
+#: includes/Hooks/ConfigHooks.php:344
 msgid "React on this article"
 msgstr "Reageer op dit artikel"
 
-#: includes/Hooks/ConfigHooks.php:335
+#: includes/Hooks/ConfigHooks.php:349
 msgid "Add your comment"
 msgstr "Plaats jouw reactie"
 
-#: includes/Hooks/ConfigHooks.php:336
+#: includes/Hooks/ConfigHooks.php:350
 msgid ""
 "You are currently logged in, therefor you don't see the fields for name, "
 "email etc."
 msgstr ""
 "Je bent op dit moment ingelogd. Daarom zien je niet de velden voor naam, e-"
 "mail etcetera."
+
+#: includes/Hooks/ConfigHooks.php:397
+msgctxt "admin"
+msgid ""
+"This SVG file could not be checked for unsafe content and was not uploaded."
+msgstr ""
+"Dit SVG-bestand kon niet worden gecontroleerd op onveilige inhoud en werd "
+"niet geüpload."
 
 #: includes/Hooks/ImageHooks.php:66
 msgctxt "admin"
@@ -2389,12 +2392,12 @@ msgstr "ACF Pro is niet geactiveerd."
 #: includes/Plugins/GravityForms/GravityForms.php:66
 msgctxt "error"
 msgid "Invalid response from license server."
-msgstr ""
+msgstr "Ongeldige reactie van licentieserver."
 
 #: includes/Plugins/GravityForms/GravityForms.php:69
 msgctxt "error"
 msgid "Unexpected response format from license server."
-msgstr ""
+msgstr "Onverwacht responsformaat van licentieserver."
 
 #: includes/Plugins/OpenIdConnect/OpenIdConnect.php:19
 msgctxt "plugin"
@@ -2425,7 +2428,7 @@ msgstr "Kon de plug-in niet downloaden."
 #: includes/Plugins/Plugin.php:109
 msgctxt "error"
 msgid "Downloaded plugin zip is empty."
-msgstr ""
+msgstr "De gedownloade plugin zip is leeg."
 
 #: includes/Plugins/PolylangPro/PolylangPro.php:106
 msgctxt "error"
@@ -2462,27 +2465,27 @@ msgctxt "CPT label plural"
 msgid "Events"
 msgstr "Evenementen"
 
-#: includes/PostTypes/Agenda.php:322
+#: includes/PostTypes/Agenda.php:324
 msgctxt "admin"
 msgid "Start date"
 msgstr "Start datum"
 
-#: includes/PostTypes/Agenda.php:330
+#: includes/PostTypes/Agenda.php:332
 msgctxt "admin"
 msgid "End date"
 msgstr "Eind datum"
 
-#: includes/PostTypes/Agenda.php:341
+#: includes/PostTypes/Agenda.php:343
 msgctxt "admin"
 msgid "Location Settings"
 msgstr "Locatie instellingen"
 
-#: includes/PostTypes/Agenda.php:346
+#: includes/PostTypes/Agenda.php:348
 msgctxt "admin"
 msgid "Show location"
 msgstr "Toon locatie"
 
-#: includes/PostTypes/Agenda.php:347
+#: includes/PostTypes/Agenda.php:349
 msgctxt "admin"
 msgid "Show location on the single page"
 msgstr "Toon de locatie op de detailpagina"
@@ -2598,7 +2601,7 @@ msgctxt "admin"
 msgid "Version notes"
 msgstr "Versienotities"
 
-#: includes/PostTypes/Asset.php:732 includes/PostTypes/Faq.php:461
+#: includes/PostTypes/Asset.php:732 includes/PostTypes/Faq.php:514
 msgctxt "admin"
 msgid "Label"
 msgstr "Label"
@@ -2873,68 +2876,68 @@ msgctxt "admin"
 msgid "Date"
 msgstr "Datum"
 
-#: includes/PostTypes/Faq.php:46
+#: includes/PostTypes/Faq.php:50
 msgctxt "CPT slug"
 msgid "faqs"
 msgstr "faqs"
 
-#: includes/PostTypes/Faq.php:54
+#: includes/PostTypes/Faq.php:58
 msgctxt "CPT label singular"
 msgid "FAQ"
 msgstr "FAQ"
 
-#: includes/PostTypes/Faq.php:62
+#: includes/PostTypes/Faq.php:66
 msgctxt "CPT label plural"
 msgid "FAQs"
 msgstr "FAQs"
 
-#: includes/PostTypes/Faq.php:176
+#: includes/PostTypes/Faq.php:216
 #, php-format
 msgctxt "admin"
 msgid "Content block %s"
 msgstr "Contentblok %s"
 
-#: includes/PostTypes/Faq.php:250
+#: includes/PostTypes/Faq.php:290
 msgctxt "admin"
 msgid "Title prefix"
 msgstr "Titel voorvoegsel"
 
-#: includes/PostTypes/Faq.php:272 languages/_jsx-strings.js:24
+#: includes/PostTypes/Faq.php:312 languages/_jsx-strings.js:24
 msgctxt "admin"
 msgid "Content settings"
 msgstr "Content instellingen"
 
-#: includes/PostTypes/Faq.php:283
+#: includes/PostTypes/Faq.php:323
 msgctxt "admin"
 msgid "ID"
 msgstr "ID"
 
-#: includes/PostTypes/Faq.php:289
+#: includes/PostTypes/Faq.php:329
 msgctxt "admin"
 msgid "Related questions"
 msgstr "Gerelateerde vragen"
 
-#: includes/PostTypes/Faq.php:308 includes/PostTypes/Faq.php:347
+#: includes/PostTypes/Faq.php:348 includes/PostTypes/Faq.php:387
 msgctxt "admin"
 msgid "FAQ settings"
 msgstr "Tag instellingen"
 
-#: includes/PostTypes/Faq.php:313 includes/PostTypes/Faq.php:414
+#: includes/PostTypes/Faq.php:353 includes/PostTypes/Faq.php:467
 msgctxt "admin"
 msgid "Single settings"
 msgstr "Detailpagina-instellingen"
 
-#: includes/PostTypes/Faq.php:322
+#: includes/PostTypes/Faq.php:362
 msgctxt "admin"
 msgid "The title shown on top of the FAQ single."
 msgstr "De titel die bovenaan de FAQ detailpagina wordt getoond."
 
-#: includes/PostTypes/Faq.php:326
+#: includes/PostTypes/Faq.php:366
 msgctxt "admin"
 msgid "Related questions title"
 msgstr "“Gerelateerde vragen”-titel"
 
-#: includes/PostTypes/Faq.php:331
+#: includes/PostTypes/Faq.php:371
 msgctxt "admin"
 msgid ""
 "The title shown on top of the \"related questions\" block on the FAQ single."
@@ -2942,28 +2945,53 @@ msgstr ""
 "De titel die bovenaan het “gerelateerde vragen”-blok op de FAQ detailpagina "
 "wordt getoond."
 
-#: includes/PostTypes/Faq.php:352
+#: includes/PostTypes/Faq.php:392
 #: includes/Traits/HasArchiveWidgetAreaFilters.php:155
 msgctxt "admin"
 msgid "Archive settings"
 msgstr "Archief instellingen"
 
-#: includes/PostTypes/Faq.php:358
+#: includes/PostTypes/Faq.php:398
 msgctxt "admin"
 msgid "Hide archive labels"
 msgstr "Verberg archief labels"
 
-#: includes/PostTypes/Faq.php:361
+#: includes/PostTypes/Faq.php:401
 msgctxt "admin"
 msgid "Hide the main category label on the archive page."
 msgstr "Verberg de hoofdcategorie labels op de archief pagina."
 
-#: includes/PostTypes/Faq.php:366
+#: includes/PostTypes/Faq.php:406
+msgctxt "admin"
+msgid "Terms on archive items"
+msgstr "Termen voor archiefitems"
+
+#: includes/PostTypes/Faq.php:410 languages/_jsx-strings.js:206
+msgctxt "admin"
+msgid "Tags"
+msgstr "Tags"
+
+#: includes/PostTypes/Faq.php:411
+msgctxt "admin"
+msgid "Categories"
+msgstr "Categorieën"
+
+#: includes/PostTypes/Faq.php:414
+msgctxt "admin"
+msgid ""
+"Which terms are shown below the title of each FAQ on the archive page. "
+"Categories are shown without their parent category."
+msgstr ""
+"Welke termen worden weergegeven onder de titel van elke FAQ op de "
+"archiefpagina. Categorieën worden weergegeven zonder hun bovenliggende "
+"categorie."
+
+#: includes/PostTypes/Faq.php:419
 msgctxt "admin"
 msgid "FAQs per page"
 msgstr "FAQs per pagina"
 
-#: includes/PostTypes/Faq.php:369
+#: includes/PostTypes/Faq.php:422
 msgctxt "admin"
 msgid ""
 "The amount of items to show on one page. Keep in mind that setting this to "
@@ -2972,22 +3000,22 @@ msgstr ""
 "Het aantal items dat per pagina getoond wordt. Let er op dat een hoog getal "
 "(100+) negatieve effecten op het gebied van performance kan hebben."
 
-#: includes/PostTypes/Faq.php:374
+#: includes/PostTypes/Faq.php:427
 msgctxt "admin"
 msgid "Show parent categories"
 msgstr "Toon hoofdcategorieën"
 
-#: includes/PostTypes/Faq.php:377
+#: includes/PostTypes/Faq.php:430
 msgctxt "admin"
 msgid "Show the parent category above each category on a FAQ item."
 msgstr "Toon de hoofdcategorie boven iedere categorie bij een FAQ item."
 
-#: includes/PostTypes/Faq.php:382
+#: includes/PostTypes/Faq.php:435
 msgctxt "admin"
 msgid "Show export button"
 msgstr "Toon exportknop"
 
-#: includes/PostTypes/Faq.php:385
+#: includes/PostTypes/Faq.php:438
 msgctxt "admin"
 msgid ""
 "Show the export button that allows the user to generate an export of the "
@@ -2997,24 +3025,24 @@ msgstr ""
 "van alle items, waarbij rekening wordt gehouden met de geselecteerde filters "
 "en sortering."
 
-#: includes/PostTypes/Faq.php:390
+#: includes/PostTypes/Faq.php:443
 msgctxt "admin"
 msgid "Show dynamic filter counts"
 msgstr "Toon dynamische filter aantallen"
 
-#: includes/PostTypes/Faq.php:393
+#: includes/PostTypes/Faq.php:446
 msgctxt "admin"
 msgid "Show post counts behind each filter that update when changing filters."
 msgstr ""
 "Toon het aantal berichten achter elk filter dat wordt bijgewerkt wanneer "
 "filters worden gewijzigd."
 
-#: includes/PostTypes/Faq.php:398
+#: includes/PostTypes/Faq.php:451
 msgctxt "admin"
 msgid "Dynamic filter counts separator"
 msgstr "Scheidingsteken voor dynamische filter aantallen"
 
-#: includes/PostTypes/Faq.php:400
+#: includes/PostTypes/Faq.php:453
 msgctxt "admin"
 msgid ""
 "The separator that is shown between the current and total counts. For "
@@ -3026,44 +3054,44 @@ msgstr ""
 "standaardwaarde, wat betekent dat deze standaard zou worden weergegeven als "
 "“1530”."
 
-#: includes/PostTypes/Faq.php:420
+#: includes/PostTypes/Faq.php:473
 msgctxt "admin"
 msgid "Enable this setting to unlock the title prefix and content blocks."
 msgstr ""
 "Zet deze instelling aan om een titel voorvoegsel en content blokken te "
 "ontgrendelen."
 
-#: includes/PostTypes/Faq.php:421
+#: includes/PostTypes/Faq.php:474
 msgctxt "admin"
 msgid "Use extra fields"
 msgstr "Gebruik extra velden"
 
-#: includes/PostTypes/Faq.php:428
+#: includes/PostTypes/Faq.php:481
 msgctxt "admin"
 msgid "The label for the title prefix."
 msgstr "Het label voor het titel voorvoegsel."
 
-#: includes/PostTypes/Faq.php:429
+#: includes/PostTypes/Faq.php:482
 msgctxt "admin"
 msgid "Title prefix label"
 msgstr "Titel voorvoegsel label"
 
-#: includes/PostTypes/Faq.php:444
+#: includes/PostTypes/Faq.php:497
 msgctxt "admin"
 msgid "Content blocks"
 msgstr "Content blokken"
 
-#: includes/PostTypes/Faq.php:451
+#: includes/PostTypes/Faq.php:504
 msgctxt "admin"
 msgid "Toggle the visibility of each content block."
 msgstr "Schakel de zichtbaarheid van ieder content blok in of uit."
 
-#: includes/PostTypes/Faq.php:460
+#: includes/PostTypes/Faq.php:513
 msgctxt "admin"
 msgid "The label that will be displayed above each content block."
 msgstr "Het label dat boven ieder content blok wordt getoond."
 
-#: includes/PostTypes/Faq.php:478
+#: includes/PostTypes/Faq.php:531
 msgctxt "admin"
 msgid "Disable ID"
 msgstr "ID uitschakelen"
@@ -3134,7 +3162,7 @@ msgid "Show the page date."
 msgstr "Toon de paginadatum."
 
 #: includes/PostTypes/Page.php:218
-#: includes/Providers/ThemeServiceProvider.php:197
+#: includes/Providers/ThemeServiceProvider.php:196
 msgctxt "admin"
 msgid "Top menu"
 msgstr "Top menu"
@@ -3379,27 +3407,27 @@ msgstr ""
 "Selecteer de pagina's die worden gebruikt voor aangepaste post-type "
 "archieven."
 
-#: includes/Providers/ThemeServiceProvider.php:196
+#: includes/Providers/ThemeServiceProvider.php:195
 msgctxt "admin"
 msgid "Primary Menu"
 msgstr "Hoofdmenu"
 
-#: includes/Providers/ThemeServiceProvider.php:198
+#: includes/Providers/ThemeServiceProvider.php:197
 msgctxt "admin"
 msgid "Footer menu"
 msgstr "Footer menu"
 
-#: includes/Providers/ThemeServiceProvider.php:199
+#: includes/Providers/ThemeServiceProvider.php:198
 msgctxt "admin"
 msgid "First column menu"
 msgstr "Menu in de eerste kolom"
 
-#: includes/Providers/ThemeServiceProvider.php:200
+#: includes/Providers/ThemeServiceProvider.php:199
 msgctxt "admin"
 msgid "Second column menu"
 msgstr "Menu in de tweede kolom"
 
-#: includes/Providers/ThemeServiceProvider.php:201
+#: includes/Providers/ThemeServiceProvider.php:200
 msgctxt "admin"
 msgid "Third column menu (Powered by Surf only)"
 msgstr ""
@@ -3470,38 +3498,38 @@ msgctxt "admin"
 msgid "No changelog available."
 msgstr "Geen changelog beschikbaar."
 
-#: includes/Services/UpdateService.php:128
+#: includes/Services/UpdateService.php:133
 msgctxt "admin"
 msgid "Current version"
 msgstr "Huidige versie"
 
-#: includes/Services/UpdateService.php:135
+#: includes/Services/UpdateService.php:140
 msgctxt "admin"
 msgid "New version"
 msgstr "Nieuwe versie"
 
-#: includes/Services/UpdateService.php:142
+#: includes/Services/UpdateService.php:147
 msgctxt "admin"
 msgid "Release date"
 msgstr "Releasedatum"
 
-#: includes/Services/UpdateService.php:149
+#: includes/Services/UpdateService.php:154
 msgctxt "admin"
 msgid "WP requirements"
 msgstr "WP-vereisten"
 
-#: includes/Services/UpdateService.php:150
+#: includes/Services/UpdateService.php:155
 #, php-format
 msgctxt "admin"
 msgid "WordPress %s"
 msgstr "WordPress %s"
 
-#: includes/Services/UpdateService.php:156
+#: includes/Services/UpdateService.php:161
 msgctxt "admin"
 msgid "PHP requirements"
 msgstr "PHP-vereisten"
 
-#: includes/Services/UpdateService.php:157
+#: includes/Services/UpdateService.php:162
 #, php-format
 msgctxt "admin"
 msgid "PHP %s"
@@ -4783,11 +4811,6 @@ msgstr "Typ om berichten te zoeken"
 msgctxt "admin"
 msgid "Category"
 msgstr "Categorie"
-
-#: languages/_jsx-strings.js:206
-msgctxt "admin"
-msgid "Tags"
-msgstr "Tags"
 
 #: languages/_jsx-strings.js:207
 msgctxt "admin"
