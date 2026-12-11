@@ -38,8 +38,14 @@
 	<x-heading :tag="$headingTag" class="faq-item__title h3">
 		<a href="{{ $faq->permalink() }}">{!! $faq->fullTitle() !!}</a>
 	</x-heading>
-	<x-category-list prefix="faq"
-					 :list="$faq->getTags()"/>
+	@if( Faq::showCategoriesOnArchiveItem() )
+		<x-category-list prefix="faq"
+						 :list="$faq->categories()"
+						 :withParents="FaqCategory::shouldShowParents()"/>
+	@elseif( Faq::showTagsOnArchiveItem() )
+		<x-category-list prefix="faq"
+						 :list="$faq->getTags()"/>
+	@endif
 	<div class="faq-item__content" id="faq-item-{{ $faq->ID() }}" data-accordion-target>
 		<p>{!! surfGetMyExcerpt(100, $faq->ID(), '...') !!}</p>
 
