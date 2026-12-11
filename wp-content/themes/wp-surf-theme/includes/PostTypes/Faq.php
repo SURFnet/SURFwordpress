@@ -411,7 +411,7 @@ class Faq extends BasePost
 						self::ARCHIVE_ITEM_TERMS_CATEGORIES => _x( 'Categories', 'admin', 'wp-surf-theme' ),
 						self::ARCHIVE_ITEM_TERMS_NONE       => _x( 'None', 'admin', 'wp-surf-theme' ),
 					],
-					'instructions'  => _x( 'Which terms are shown below the title of each FAQ on the archive page. Categories follow the "Show parent categories" setting.', 'admin', 'wp-surf-theme' ),
+					'instructions'  => _x( 'Which terms are shown below the title of each FAQ on the archive page. Categories are shown without their parent category.', 'admin', 'wp-surf-theme' ),
 				],
 				[
 					'key'           => 'faq_field_faq_archive_posts_per_page',

@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: WP SURF Theme\n"
-"POT-Creation-Date: 2026-10-29 14:17+0100\n"
+"POT-Creation-Date: 2026-12-11 12:13+0100\n"
 "PO-Revision-Date: 2025-11-07 11:58+0100\n"
 "Last-Translator: \n"
 "Language-Team: SURF B.V. <info@vsurf.nl>\n"
@@ -137,7 +137,7 @@ msgid "Category"
 msgstr ""
 
 #: views/agenda/archive.blade.php:57 views/agenda/item.blade.php:37
-#: views/vacancy/single.blade.php:68
+#: views/vacancy/single.blade.php:67
 msgid "Location"
 msgstr ""
 
@@ -156,7 +156,7 @@ msgstr ""
 #: views/agenda/single.blade.php:116 views/asset/single.blade.php:93
 #: views/download/single.blade.php:81 views/home.blade.php:98
 #: views/parts/content-page.blade.php:48 views/parts/content.blade.php:37
-#: views/post/single.blade.php:83 views/vacancy/single.blade.php:129
+#: views/post/single.blade.php:83 views/vacancy/single.blade.php:128
 msgctxt "admin"
 msgid "Edit"
 msgstr ""
@@ -176,11 +176,11 @@ msgstr ""
 msgid "No asset items have been found."
 msgstr ""
 
-#: views/asset/pagination.blade.php:17
+#: views/asset/pagination.blade.php:17 views/blocks/roadmap.blade.php:42
 msgid "Previous"
 msgstr ""
 
-#: views/asset/pagination.blade.php:33
+#: views/asset/pagination.blade.php:33 views/blocks/roadmap.blade.php:45
 msgid "Next"
 msgstr ""
 
@@ -226,8 +226,8 @@ msgstr ""
 msgid "Categories"
 msgstr ""
 
-#: views/asset/parts/category-top-menu-children.blade.php:19
-#: views/components/pages/top-menu-sub-toggle.blade.php:3
+#: views/asset/parts/category-top-menu-children.blade.php:16
+#: views/components/pages/top-menu-sub-toggle.blade.php:4
 msgid "Toggle submenu"
 msgstr ""
 
@@ -269,8 +269,8 @@ msgstr ""
 msgid "View item"
 msgstr ""
 
-#: views/blocks/articles.blade.php:44 views/blocks/articles.blade.php:66
-#: views/blocks/articles.blade.php:89
+#: views/blocks/articles.blade.php:48 views/blocks/articles.blade.php:70
+#: views/blocks/articles.blade.php:93
 msgid "Read more articles"
 msgstr ""
 
@@ -378,7 +378,8 @@ msgstr[1] ""
 msgid "Category: %s"
 msgstr ""
 
-#: views/components/language-switch.blade.php:22
+#: views/components/language-switch.blade.php:19
+#: views/components/language-switch.blade.php:28
 msgid "Switch language"
 msgstr ""
 
@@ -463,7 +464,7 @@ msgstr ""
 msgid "Cancel search"
 msgstr ""
 
-#: views/faq/item.blade.php:47 views/search/item.blade.php:44
+#: views/faq/item.blade.php:52 views/search/item.blade.php:44
 msgid "Read more"
 msgstr ""
 
@@ -624,23 +625,23 @@ msgstr ""
 msgid "No vacancies were found."
 msgstr ""
 
-#: views/vacancy/single.blade.php:72
+#: views/vacancy/single.blade.php:71
 msgid "Degree"
 msgstr ""
 
-#: views/vacancy/single.blade.php:76
+#: views/vacancy/single.blade.php:75
 msgid "Employment"
 msgstr ""
 
-#: views/vacancy/single.blade.php:80
+#: views/vacancy/single.blade.php:79
 msgid "Salary"
 msgstr ""
 
-#: views/vacancy/single.blade.php:84
+#: views/vacancy/single.blade.php:83
 msgid "Hours per week"
 msgstr ""
 
-#: views/vacancy/single.blade.php:88
+#: views/vacancy/single.blade.php:87
 msgid "Deadline"
 msgstr ""
 
@@ -927,7 +928,7 @@ msgstr ""
 
 #: includes/Admin/MetaBoxes/MenuItemSettings.php:72
 #: includes/PostTypes/Asset.php:737 includes/PostTypes/Asset.php:1022
-#: languages/_jsx-strings.js:107
+#: includes/PostTypes/Faq.php:412 languages/_jsx-strings.js:107
 msgctxt "admin"
 msgid "None"
 msgstr ""
@@ -957,8 +958,8 @@ msgstr ""
 #: includes/Admin/MetaBoxes/ThemeSettings.php:56
 #: includes/Core/Traits/HasLocalizedSettingsPage.php:73
 #: includes/Core/Traits/HasLocalizedSettingsPage.php:89
-#: includes/PostTypes/Agenda.php:318 includes/PostTypes/Asset.php:833
-#: includes/PostTypes/Download.php:179 includes/PostTypes/Faq.php:279
+#: includes/PostTypes/Agenda.php:320 includes/PostTypes/Asset.php:833
+#: includes/PostTypes/Download.php:179 includes/PostTypes/Faq.php:319
 #: includes/PostTypes/Page.php:170 includes/PostTypes/Vacancy.php:564
 #: languages/_jsx-strings.js:38
 msgctxt "admin"
@@ -1863,111 +1864,111 @@ msgstr ""
 msgid "No file to index"
 msgstr ""
 
-#: includes/Enums/Theme.php:235
+#: includes/Enums/Theme.php:236
 msgid "SURF colors"
 msgstr ""
 
-#: includes/Enums/Theme.php:239
+#: includes/Enums/Theme.php:240
 msgctxt "admin"
 msgid "Blue"
 msgstr ""
 
-#: includes/Enums/Theme.php:244
+#: includes/Enums/Theme.php:245
 msgctxt "admin"
 msgid "Red"
 msgstr ""
 
-#: includes/Enums/Theme.php:249
+#: includes/Enums/Theme.php:250
 msgctxt "admin"
 msgid "Green"
 msgstr ""
 
-#: includes/Enums/Theme.php:254
+#: includes/Enums/Theme.php:255
 msgctxt "admin"
 msgid "Orange"
 msgstr ""
 
-#: includes/Enums/Theme.php:259
+#: includes/Enums/Theme.php:260
 msgctxt "admin"
 msgid "Purple"
 msgstr ""
 
-#: includes/Enums/Theme.php:266
+#: includes/Enums/Theme.php:267
 msgctxt "admin"
 msgid "5% colors"
 msgstr ""
 
-#: includes/Enums/Theme.php:270
+#: includes/Enums/Theme.php:271
 msgctxt "admin"
 msgid "Blue 5%"
 msgstr ""
 
-#: includes/Enums/Theme.php:275
+#: includes/Enums/Theme.php:276
 msgctxt "admin"
 msgid "Red 5%"
 msgstr ""
 
-#: includes/Enums/Theme.php:280
+#: includes/Enums/Theme.php:281
 msgctxt "admin"
 msgid "Green 5%"
 msgstr ""
 
-#: includes/Enums/Theme.php:285
+#: includes/Enums/Theme.php:286
 msgctxt "admin"
 msgid "Orange 5%"
 msgstr ""
 
-#: includes/Enums/Theme.php:290
+#: includes/Enums/Theme.php:291
 msgctxt "admin"
 msgid "Purple 5%"
 msgstr ""
 
-#: includes/Enums/Theme.php:297
+#: includes/Enums/Theme.php:298
 msgctxt "admin"
 msgid "Neutral colors"
 msgstr ""
 
-#: includes/Enums/Theme.php:301
+#: includes/Enums/Theme.php:302
 msgctxt "admin"
 msgid "Black"
 msgstr ""
 
-#: includes/Enums/Theme.php:306
+#: includes/Enums/Theme.php:307
 msgctxt "admin"
 msgid "Grey"
 msgstr ""
 
-#: includes/Enums/Theme.php:311
+#: includes/Enums/Theme.php:312
 msgctxt "admin"
 msgid "White"
 msgstr ""
 
-#: includes/Enums/Theme.php:321
+#: includes/Enums/Theme.php:322
 msgctxt "admin"
 msgid "Powered by colors"
 msgstr ""
 
-#: includes/Enums/Theme.php:325 includes/Providers/BlockServiceProvider.php:156
+#: includes/Enums/Theme.php:326 includes/Providers/BlockServiceProvider.php:156
 msgctxt "admin"
 msgid "Primary"
 msgstr ""
 
-#: includes/Enums/Theme.php:330 includes/Providers/BlockServiceProvider.php:162
+#: includes/Enums/Theme.php:331 includes/Providers/BlockServiceProvider.php:162
 msgctxt "admin"
 msgid "Secondary"
 msgstr ""
 
-#: includes/Enums/Theme.php:335
+#: includes/Enums/Theme.php:336
 msgctxt "admin"
 msgid "Tertiary"
 msgstr ""
 
-#: includes/Enums/Theme.php:340
+#: includes/Enums/Theme.php:341
 msgctxt "admin"
 msgid "Quaternary"
 msgstr ""
 
-#: includes/Helpers/AttachmentHelper.php:176
+#: includes/Helpers/AttachmentHelper.php:177
 msgctxt "admin"
 msgid ".md (Markdown)"
 msgstr ""
@@ -2237,23 +2238,29 @@ msgctxt "error"
 msgid "Invalid font file type."
 msgstr ""
 
-#: includes/Hooks/ConfigHooks.php:258
+#: includes/Hooks/ConfigHooks.php:264
 msgctxt "rest"
 msgid "Only authenticated users can access the REST API."
 msgstr ""
 
-#: includes/Hooks/ConfigHooks.php:330
+#: includes/Hooks/ConfigHooks.php:344
 msgid "React on this article"
 msgstr ""
 
-#: includes/Hooks/ConfigHooks.php:335
+#: includes/Hooks/ConfigHooks.php:349
 msgid "Add your comment"
 msgstr ""
 
-#: includes/Hooks/ConfigHooks.php:336
+#: includes/Hooks/ConfigHooks.php:350
 msgid ""
 "You are currently logged in, therefor you don't see the fields for name, "
 "email etc."
+msgstr ""
+
+#: includes/Hooks/ConfigHooks.php:397
+msgctxt "admin"
+msgid ""
+"This SVG file could not be checked for unsafe content and was not uploaded."
 msgstr ""
 
 #: includes/Hooks/ImageHooks.php:66
@@ -2390,27 +2397,27 @@ msgctxt "CPT label plural"
 msgid "Events"
 msgstr ""
 
-#: includes/PostTypes/Agenda.php:322
+#: includes/PostTypes/Agenda.php:324
 msgctxt "admin"
 msgid "Start date"
 msgstr ""
 
-#: includes/PostTypes/Agenda.php:330
+#: includes/PostTypes/Agenda.php:332
 msgctxt "admin"
 msgid "End date"
 msgstr ""
 
-#: includes/PostTypes/Agenda.php:341
+#: includes/PostTypes/Agenda.php:343
 msgctxt "admin"
 msgid "Location Settings"
 msgstr ""
 
-#: includes/PostTypes/Agenda.php:346
+#: includes/PostTypes/Agenda.php:348
 msgctxt "admin"
 msgid "Show location"
 msgstr ""
 
-#: includes/PostTypes/Agenda.php:347
+#: includes/PostTypes/Agenda.php:349
 msgctxt "admin"
 msgid "Show location on the single page"
 msgstr ""
@@ -2526,7 +2533,7 @@ msgctxt "admin"
 msgid "Version notes"
 msgstr ""
 
-#: includes/PostTypes/Asset.php:732 includes/PostTypes/Faq.php:461
+#: includes/PostTypes/Asset.php:732 includes/PostTypes/Faq.php:514
 msgctxt "admin"
 msgid "Label"
 msgstr ""
@@ -2791,139 +2798,161 @@ msgctxt "admin"
 msgid "Date"
 msgstr ""
 
-#: includes/PostTypes/Faq.php:46
+#: includes/PostTypes/Faq.php:50
 msgctxt "CPT slug"
 msgid "faqs"
 msgstr ""
 
-#: includes/PostTypes/Faq.php:54
+#: includes/PostTypes/Faq.php:58
 msgctxt "CPT label singular"
 msgid "FAQ"
 msgstr ""
 
-#: includes/PostTypes/Faq.php:62
+#: includes/PostTypes/Faq.php:66
 msgctxt "CPT label plural"
 msgid "FAQs"
 msgstr ""
 
-#: includes/PostTypes/Faq.php:176
+#: includes/PostTypes/Faq.php:216
 #, php-format
 msgctxt "admin"
 msgid "Content block %s"
 msgstr ""
 
-#: includes/PostTypes/Faq.php:250
+#: includes/PostTypes/Faq.php:290
 msgctxt "admin"
 msgid "Title prefix"
 msgstr ""
 
-#: includes/PostTypes/Faq.php:272 languages/_jsx-strings.js:24
+#: includes/PostTypes/Faq.php:312 languages/_jsx-strings.js:24
 msgctxt "admin"
 msgid "Content settings"
 msgstr ""
 
-#: includes/PostTypes/Faq.php:283
+#: includes/PostTypes/Faq.php:323
 msgctxt "admin"
 msgid "ID"
 msgstr ""
 
-#: includes/PostTypes/Faq.php:289
+#: includes/PostTypes/Faq.php:329
 msgctxt "admin"
 msgid "Related questions"
 msgstr ""
 
-#: includes/PostTypes/Faq.php:308 includes/PostTypes/Faq.php:347
+#: includes/PostTypes/Faq.php:348 includes/PostTypes/Faq.php:387
 msgctxt "admin"
 msgid "FAQ settings"
 msgstr ""
 
-#: includes/PostTypes/Faq.php:313 includes/PostTypes/Faq.php:414
+#: includes/PostTypes/Faq.php:353 includes/PostTypes/Faq.php:467
 msgctxt "admin"
 msgid "Single settings"
 msgstr ""
 
-#: includes/PostTypes/Faq.php:322
+#: includes/PostTypes/Faq.php:362
 msgctxt "admin"
 msgid "The title shown on top of the FAQ single."
 msgstr ""
 
-#: includes/PostTypes/Faq.php:326
+#: includes/PostTypes/Faq.php:366
 msgctxt "admin"
 msgid "Related questions title"
 msgstr ""
 
-#: includes/PostTypes/Faq.php:331
+#: includes/PostTypes/Faq.php:371
 msgctxt "admin"
 msgid ""
 "The title shown on top of the \"related questions\" block on the FAQ single."
 msgstr ""
 
-#: includes/PostTypes/Faq.php:352
+#: includes/PostTypes/Faq.php:392
 #: includes/Traits/HasArchiveWidgetAreaFilters.php:155
 msgctxt "admin"
 msgid "Archive settings"
 msgstr ""
 
-#: includes/PostTypes/Faq.php:358
+#: includes/PostTypes/Faq.php:398
 msgctxt "admin"
 msgid "Hide archive labels"
 msgstr ""
 
-#: includes/PostTypes/Faq.php:361
+#: includes/PostTypes/Faq.php:401
 msgctxt "admin"
 msgid "Hide the main category label on the archive page."
 msgstr ""
 
-#: includes/PostTypes/Faq.php:366
+#: includes/PostTypes/Faq.php:406
+msgctxt "admin"
+msgid "Terms on archive items"
+msgstr ""
+
+#: includes/PostTypes/Faq.php:410 languages/_jsx-strings.js:206
+msgctxt "admin"
+msgid "Tags"
+msgstr ""
+
+#: includes/PostTypes/Faq.php:411
+msgctxt "admin"
+msgid "Categories"
+msgstr ""
+
+#: includes/PostTypes/Faq.php:414
+msgctxt "admin"
+msgid ""
+"Which terms are shown below the title of each FAQ on the archive page. "
+"Categories are shown without their parent category."
+msgstr ""
+
+#: includes/PostTypes/Faq.php:419
 msgctxt "admin"
 msgid "FAQs per page"
 msgstr ""
 
-#: includes/PostTypes/Faq.php:369
+#: includes/PostTypes/Faq.php:422
 msgctxt "admin"
 msgid ""
 "The amount of items to show on one page. Keep in mind that setting this to "
 "high numbers (100+) can negatively affect performance."
 msgstr ""
 
-#: includes/PostTypes/Faq.php:374
+#: includes/PostTypes/Faq.php:427
 msgctxt "admin"
 msgid "Show parent categories"
 msgstr ""
 
-#: includes/PostTypes/Faq.php:377
+#: includes/PostTypes/Faq.php:430
 msgctxt "admin"
 msgid "Show the parent category above each category on a FAQ item."
 msgstr ""
 
-#: includes/PostTypes/Faq.php:382
+#: includes/PostTypes/Faq.php:435
 msgctxt "admin"
 msgid "Show export button"
 msgstr ""
 
-#: includes/PostTypes/Faq.php:385
+#: includes/PostTypes/Faq.php:438
 msgctxt "admin"
 msgid ""
 "Show the export button that allows the user to generate an export of the "
 "items while respecting the selected filters and sorting."
 msgstr ""
 
-#: includes/PostTypes/Faq.php:390
+#: includes/PostTypes/Faq.php:443
 msgctxt "admin"
 msgid "Show dynamic filter counts"
 msgstr ""
 
-#: includes/PostTypes/Faq.php:393
+#: includes/PostTypes/Faq.php:446
 msgctxt "admin"
 msgid "Show post counts behind each filter that update when changing filters."
 msgstr ""
 
-#: includes/PostTypes/Faq.php:398
+#: includes/PostTypes/Faq.php:451
 msgctxt "admin"
 msgid "Dynamic filter counts separator"
 msgstr ""
 
-#: includes/PostTypes/Faq.php:400
+#: includes/PostTypes/Faq.php:453
 msgctxt "admin"
 msgid ""
 "The separator that is shown between the current and total counts. For "
@@ -2931,42 +2960,42 @@ msgid ""
 "meaning that by default it would be shown as \"1530\"."
 msgstr ""
 
-#: includes/PostTypes/Faq.php:420
+#: includes/PostTypes/Faq.php:473
 msgctxt "admin"
 msgid "Enable this setting to unlock the title prefix and content blocks."
 msgstr ""
 
-#: includes/PostTypes/Faq.php:421
+#: includes/PostTypes/Faq.php:474
 msgctxt "admin"
 msgid "Use extra fields"
 msgstr ""
 
-#: includes/PostTypes/Faq.php:428
+#: includes/PostTypes/Faq.php:481
 msgctxt "admin"
 msgid "The label for the title prefix."
 msgstr ""
 
-#: includes/PostTypes/Faq.php:429
+#: includes/PostTypes/Faq.php:482
 msgctxt "admin"
 msgid "Title prefix label"
 msgstr ""
 
-#: includes/PostTypes/Faq.php:444
+#: includes/PostTypes/Faq.php:497
 msgctxt "admin"
 msgid "Content blocks"
 msgstr ""
 
-#: includes/PostTypes/Faq.php:451
+#: includes/PostTypes/Faq.php:504
 msgctxt "admin"
 msgid "Toggle the visibility of each content block."
 msgstr ""
 
-#: includes/PostTypes/Faq.php:460
+#: includes/PostTypes/Faq.php:513
 msgctxt "admin"
 msgid "The label that will be displayed above each content block."
 msgstr ""
 
-#: includes/PostTypes/Faq.php:478
+#: includes/PostTypes/Faq.php:531
 msgctxt "admin"
 msgid "Disable ID"
 msgstr ""
@@ -3037,7 +3066,7 @@ msgid "Show the page date."
 msgstr ""
 
 #: includes/PostTypes/Page.php:218
-#: includes/Providers/ThemeServiceProvider.php:197
+#: includes/Providers/ThemeServiceProvider.php:196
 msgctxt "admin"
 msgid "Top menu"
 msgstr ""
@@ -3276,27 +3305,27 @@ msgctxt "admin"
 msgid "Select the pages that are used for custom post type archives."
 msgstr ""
 
-#: includes/Providers/ThemeServiceProvider.php:196
+#: includes/Providers/ThemeServiceProvider.php:195
 msgctxt "admin"
 msgid "Primary Menu"
 msgstr ""
 
-#: includes/Providers/ThemeServiceProvider.php:198
+#: includes/Providers/ThemeServiceProvider.php:197
 msgctxt "admin"
 msgid "Footer menu"
 msgstr ""
 
-#: includes/Providers/ThemeServiceProvider.php:199
+#: includes/Providers/ThemeServiceProvider.php:198
 msgctxt "admin"
 msgid "First column menu"
 msgstr ""
 
-#: includes/Providers/ThemeServiceProvider.php:200
+#: includes/Providers/ThemeServiceProvider.php:199
 msgctxt "admin"
 msgid "Second column menu"
 msgstr ""
 
-#: includes/Providers/ThemeServiceProvider.php:201
+#: includes/Providers/ThemeServiceProvider.php:200
 msgctxt "admin"
 msgid "Third column menu (Powered by Surf only)"
 msgstr ""
@@ -3366,38 +3395,38 @@ msgctxt "admin"
 msgid "No changelog available."
 msgstr ""
 
-#: includes/Services/UpdateService.php:128
+#: includes/Services/UpdateService.php:133
 msgctxt "admin"
 msgid "Current version"
 msgstr ""
 
-#: includes/Services/UpdateService.php:135
+#: includes/Services/UpdateService.php:140
 msgctxt "admin"
 msgid "New version"
 msgstr ""
 
-#: includes/Services/UpdateService.php:142
+#: includes/Services/UpdateService.php:147
 msgctxt "admin"
 msgid "Release date"
 msgstr ""
 
-#: includes/Services/UpdateService.php:149
+#: includes/Services/UpdateService.php:154
 msgctxt "admin"
 msgid "WP requirements"
 msgstr ""
 
-#: includes/Services/UpdateService.php:150
+#: includes/Services/UpdateService.php:155
 #, php-format
 msgctxt "admin"
 msgid "WordPress %s"
 msgstr ""
 
-#: includes/Services/UpdateService.php:156
+#: includes/Services/UpdateService.php:161
 msgctxt "admin"
 msgid "PHP requirements"
 msgstr ""
 
-#: includes/Services/UpdateService.php:157
+#: includes/Services/UpdateService.php:162
 #, php-format
 msgctxt "admin"
 msgid "PHP %s"
@@ -4660,11 +4689,6 @@ msgstr ""
 #: languages/_jsx-strings.js:205
 msgctxt "admin"
 msgid "Category"
-msgstr ""
-
-#: languages/_jsx-strings.js:206
-msgctxt "admin"
-msgid "Tags"
 msgstr ""
 
 #: languages/_jsx-strings.js:207
