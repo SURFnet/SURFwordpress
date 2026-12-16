@@ -2,10 +2,17 @@
 	use SURF\Helpers\SocialHelper;
 	use SURF\Enums\Theme;
 
-	$isSURF         = Theme::isSURF();
-	$socialLinks    = SocialHelper::getFollowList();
-	$hasFirstColumn = $isSURF || !empty( $socialLinks );
-	$useWidgets     = surfShowNewFooter();
+	$isSURF      = Theme::isSURF();
+	$socialLinks = SocialHelper::getFollowList();
+	$useWidgets  = surfShowNewFooter();
+
+	// A Social Menu widget in the footer already shows the social links, so don't show them twice.
+	$showSocials = !empty( $socialLinks );
+	if ( $useWidgets && surfFooterHasSocialWidget() ) {
+		$showSocials = false;
+	}
+
+	$hasFirstColumn = $isSURF || $showSocials;
 
 	// Different options:
 	// - if is SURF site: footer with branding
@@ -28,7 +35,7 @@
 						<span class="footer__branding-slogan">{{ __('Driving innovation together', 'wp-surf-theme') }}</span>
 					</div>
 				@endif
-				@if( !empty( $socialLinks ) )
+				@if( $showSocials )
 					<div class="footer__socials">
 						<x-social-links :socialLinks="$socialLinks" headingClass="screen-reader-text" title="{{ __('Follow us', 'wp-surf-theme') }}"/>
 					</div>
