@@ -311,6 +311,27 @@ function surfShowNewFooter(): bool
 }
 
 /**
+ * Whether the footer widget area contains a Social Menu widget.
+ * The theme then leaves the social links to that widget, so they are not shown twice.
+ * @return bool
+ */
+function surfFooterHasSocialWidget(): bool
+{
+	$widgets = wp_get_sidebars_widgets()['footer'] ?? [];
+	if ( !is_array( $widgets ) ) {
+		return false;
+	}
+
+	foreach ( $widgets as $widgetId ) {
+		if ( str_starts_with( (string) $widgetId, 'surf_social_menu-' ) ) {
+			return true;
+		}
+	}
+
+	return false;
+}
+
+/**
  * @param $needle
  * @param $haystack
  * @return false|int|string
