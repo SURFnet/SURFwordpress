@@ -32,6 +32,7 @@ class Agenda extends BasePost
 	public const FIELD_END_DATE       = 'end_date';
 	public const FIELD_SHOW_LOCATION  = 'show_location';
 	public const SETTING_SHOW_RELATED = 'agenda_single_show_related_items';
+	public const SETTING_FILL_RELATED = 'agenda_single_fill_related_items';
 	public const SETTING_HIDE_EXPIRED = 'agenda_archive_hide_expired';
 
 	/**
@@ -298,6 +299,16 @@ class Agenda extends BasePost
 	public function showRelatedItems(): bool
 	{
 		return (bool) Theme::getGlobalOption( static::SETTING_SHOW_RELATED, true );
+	}
+
+	/**
+	 * Whether the related items are filled up with other recent events when the categories give fewer than three.
+	 * Disabled by default, so sites only show events from the same categories
+	 * @return bool
+	 */
+	public static function fillRelatedItems(): bool
+	{
+		return (bool) Theme::getGlobalOption( static::SETTING_FILL_RELATED, false );
 	}
 
 	/**

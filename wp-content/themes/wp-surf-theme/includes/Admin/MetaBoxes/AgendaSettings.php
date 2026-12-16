@@ -80,6 +80,24 @@ class AgendaSettings
 				'default_value' => true,
 				'instructions'  => _x( 'Show the related items block at the bottom of the single page.', 'admin', 'wp-surf-theme' ),
 			],
+			[
+				'key'               => 'field_agenda_global_settings_single_fill_related_items',
+				'label'             => _x( 'Fill up related items', 'admin', 'wp-surf-theme' ),
+				'name'              => Agenda::SETTING_FILL_RELATED,
+				'type'              => 'true_false',
+				'ui'                => true,
+				'default_value'     => false,
+				'instructions'      => _x( 'When the categories of the event give fewer than three related items, fill up the block with the most recent other events.', 'admin', 'wp-surf-theme' ),
+				'conditional_logic' => [
+					[
+						[
+							'field'    => 'field_agenda_global_settings_single_show_related_items',
+							'operator' => '==',
+							'value'    => '1',
+						],
+					],
+				],
+			],
 		];
 	}
 

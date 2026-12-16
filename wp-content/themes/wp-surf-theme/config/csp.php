@@ -48,6 +48,8 @@ return [
 			'*.openstreetmap.org',
 			'*.vimeo.com',
 			'*.youtube.com',
+			// Privacy-enhanced YouTube embeds (e.g. openconext.org)
+			'www.youtube-nocookie.com',
 			'eu.frcapi.com',
 		],
 		'img-src'     => [
