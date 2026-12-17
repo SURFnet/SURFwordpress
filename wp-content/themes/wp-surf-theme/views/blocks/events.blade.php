@@ -8,10 +8,14 @@
 	 * @var string $content
 	 * @var boolean $hideImagesOnMobile
 	 * @var string $blockName
-	 * @var PostCollection $posts
+	 * @var PostCollection $events
 	 * @var Block $block
 	 */
 
+	// Hide the whole block (title, intro and button included) when there are no events to show.
+	if ( !$block->inEditor() && $events->isEmpty() ) {
+		return;
+	}
 @endphp
 
 <section class="{{ $block->inEditor() ? 'pointer-events-none' : 'surf-block surf-block-events alignfull' }}">

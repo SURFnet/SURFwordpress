@@ -83,6 +83,42 @@ trait ArchiveController
 	}
 
 	/**
+	 * Gets the post types from the `post_type` request parameter (a string or an array),
+	 * limited to the post types visitors may filter on: public post types except attachments,
+	 * plus the post type of this archive. Anything else (e.g. reusable blocks or ACF field groups) is ignored.
+	 * @return string[]
+	 */
+	public static function getRequestedPostTypes(): array
+	{
+		$requested = Helper::getItem( $_REQUEST, 'post_type', [] );
+		if ( !is_array( $requested ) ) {
+			$requested = [ $requested ];
+		}
+
+		$allowed = get_post_types( [ 'public' => true ] );
+		unset( $allowed['attachment'] );
+
+		$archivePostType = static::getPostType();
+		if ( post_type_exists( $archivePostType ) ) {
+			$allowed[ $archivePostType ] = $archivePostType;
+		}
+
+		$postTypes = [];
+		foreach ( $requested as $postType ) {
+			if ( !is_string( $postType ) ) {
+				continue;
+			}
+
+			$postType = sanitize_key( wp_unslash( $postType ) );
+			if ( isset( $allowed[ $postType ] ) ) {
+				$postTypes[] = $postType;
+			}
+		}
+
+		return array_values( array_unique( $postTypes ) );
+	}
+
+	/**
 	 * Post Type the controller is using.
 	 * @return string
 	 */
@@ -176,8 +212,21 @@ trait ArchiveController
 		}
 
 		if ( isset( $_REQUEST['post_type'] ) ) {
-			$query->set( 'is_filtering', 1 );
-			$query->set( 'post_type', Helper::getSanitizedRequest( 'post_type' ) );
+			$postTypes = static::getRequestedPostTypes();
+			if ( !empty( $postTypes ) ) {
+				$query->set( 'is_filtering', 1 );
+
+				// Keep a single post type as a string, as before, for code that reads it back with $query->get().
+				if ( count( $postTypes ) === 1 ) {
+					$query->set( 'post_type', $postTypes[0] );
+				} else {
+					$query->set( 'post_type', $postTypes );
+				}
+			} else {
+				// WordPress itself also reads post_type from the URL, so set the default explicitly
+				// instead of leaving a post type that is not allowed in the query.
+				$query->set( 'post_type', static::getPostType() === 'search' ? 'any' : static::getPostType() );
+			}
 		}
 
 		$add_tax_query = static::getTaxQuery();
