@@ -28,8 +28,8 @@ class ExportService
 	protected string     $postType;
 	protected array      $filters = [];
 
-	protected Spreadsheet $spreadsheet;
-	protected Mpdf        $mpdf;
+	protected ?Spreadsheet $spreadsheet = null;
+	protected ?Mpdf        $mpdf        = null;
 	protected array       $sheetTerms = [];
 
 	protected bool $isXlsx = false;
@@ -47,9 +47,6 @@ class ExportService
 		$this->posts    = $posts;
 		$this->postType = $postType;
 		$this->filters  = $filters;
-
-		$this->spreadsheet = new Spreadsheet();
-		$this->mpdf        = new Mpdf();
 	}
 
 	/**
@@ -143,6 +140,8 @@ class ExportService
 	 */
 	protected function setupXlsx(): void
 	{
+		// Created here instead of in the constructor, so nothing heavy happens when the export is disabled.
+		$this->spreadsheet = new Spreadsheet();
 		$this->spreadsheet->getDefaultStyle()->getAlignment()->setWrapText( true )
 		                  ->setVertical( Alignment::VERTICAL_TOP );
 
@@ -448,6 +447,8 @@ class ExportService
 	{
 		error_reporting( 0 );
 
+		// Created here instead of in the constructor, so nothing heavy happens when the export is disabled.
+		$this->mpdf = new Mpdf();
 		$this->mpdf->SetTitle( 'Export' );
 
 		$css   = vite()->entry( 'src/scss/exports.scss', true );
@@ -549,7 +550,23 @@ class ExportService
 	 */
 	protected function isEnabled(): bool
 	{
-		return static::getEnabledStates()[ $this->postType ] ?? false;
+		return static::isEnabledFor( $this->postType );
+	}
+
+	/**
+	 * Whether the export is available for the given post type.
+	 * Only post types listed in getEnabledStates() can be exported, and only when their export setting is on.
+	 * @param string $postType
+	 * @return bool
+	 */
+	public static function isEnabledFor( string $postType ): bool
+	{
+		$states = static::getEnabledStates();
+		if ( !array_key_exists( $postType, $states ) ) {
+			return false;
+		}
+
+		return (bool) $states[ $postType ];
 	}
 
 	/**

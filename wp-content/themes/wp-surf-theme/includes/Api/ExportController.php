@@ -11,6 +11,7 @@ use SURF\Helpers\PolylangHelper;
 use SURF\Helpers\TermHelper;
 use SURF\PostTypes\Faq;
 use SURF\Services\ExportService;
+use WP_Error;
 use WP_Query;
 use WP_REST_Request;
 
@@ -68,14 +69,19 @@ class ExportController
 
 	/**
 	 * @param WP_REST_Request $request
-	 * @return void
+	 * @return WP_Error|null Error when the export is not available, otherwise the file is sent and the request ends.
 	 * @throws Exception
 	 * @throws MpdfException
 	 */
-	public function exportPostType( WP_REST_Request $request ): void
+	public function exportPostType( WP_REST_Request $request ): ?WP_Error
 	{
 		$postType    = $request->get_param( 'post_type' );
 		$filterTerms = [];
+
+		// Check first, before any query or export library is loaded: the endpoint is public.
+		if ( !is_string( $postType ) || !ExportService::isEnabledFor( $postType ) ) {
+			return new WP_Error( 'rest_not_found', __( 'This export is not available.', 'wp-surf-theme' ), [ 'status' => 404 ] );
+		}
 
 		$args = [
 			'post_type'      => $postType,
@@ -127,6 +133,8 @@ class ExportController
 			'pdf'   => $this->exportToPdf( $posts, $postType, $filters, $filterTerms ),
 			default => $this->exportToCsv( $posts, $postType, $filters, $filterTerms )
 		};
+
+		return null;
 	}
 
 	/**

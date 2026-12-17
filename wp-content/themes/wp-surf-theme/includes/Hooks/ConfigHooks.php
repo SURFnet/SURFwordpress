@@ -39,6 +39,21 @@ class ConfigHooks
 	}
 
 	/**
+	 * Removes the "Archives:" prefix from the title of post type archives (e.g. "Archives: Events" becomes "Events"),
+	 * used when no archive page is set. Category, tag and date archives keep their prefix.
+	 * @param string $prefix
+	 * @return string
+	 */
+	public static function removePostTypeArchiveTitlePrefix( string $prefix ): string
+	{
+		if ( is_post_type_archive() ) {
+			return '';
+		}
+
+		return $prefix;
+	}
+
+	/**
 	 * add_action() or remove_action() calls.
 	 * Please read the documentation at <https://developer.wordpress.org/reference/functions/add_action/>.
 	 * ----------------------------------------------------------------------------
@@ -103,6 +118,9 @@ class ConfigHooks
 
 		/* Add custom block classes */
 		add_filter( 'render_block', [ static::class, 'addCustomBlockClasses' ], 10, 3 );
+
+		/* Post type archive titles without the "Archives:" prefix */
+		add_filter( 'get_the_archive_title_prefix', [ static::class, 'removePostTypeArchiveTitlePrefix' ] );
 
 		/* Comment form adjustments */
 		add_filter( 'comment_form_defaults', [ static::class, 'changeCommentFields' ], 10, 2 );

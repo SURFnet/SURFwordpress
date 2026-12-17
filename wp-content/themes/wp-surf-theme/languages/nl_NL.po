@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: WP SURF Theme\n"
-"POT-Creation-Date: 2026-12-11 12:13+0100\n"
-"PO-Revision-Date: 2026-12-11 12:13+0100\n"
+"POT-Creation-Date: 2026-12-17 13:32+0100\n"
+"PO-Revision-Date: 2026-12-17 13:32+0100\n"
 "Last-Translator: Saskia Bouten <saskia@van-ons.nl>\n"
 "Language-Team: SURF B.V. <info@surf.nl>\n"
 "Language: nl_NL\n"
@@ -290,7 +290,7 @@ msgstr "Foto van %s"
 msgid "View all files"
 msgstr "Bekijk alle bestanden"
 
-#: views/blocks/events.blade.php:38
+#: views/blocks/events.blade.php:42
 msgid "View more events"
 msgstr "Bekijk meer evenementen"
 
@@ -412,7 +412,7 @@ msgid "Share this article"
 msgstr "Deel dit artikel"
 
 #: views/components/social-links.blade.php:16
-#: views/parts/footer-extended.blade.php:33
+#: views/parts/footer-extended.blade.php:40
 msgid "Follow us"
 msgstr "Volg ons"
 
@@ -530,7 +530,7 @@ msgstr ""
 msgid "Continue reading %s"
 msgstr "Verder lezen %s"
 
-#: views/parts/footer-extended.blade.php:28
+#: views/parts/footer-extended.blade.php:35
 msgid "Driving innovation together"
 msgstr "Samen aanjagen van vernieuwing"
 
@@ -782,6 +782,20 @@ msgctxt "admin"
 msgid "Show the related items block at the bottom of the single page."
 msgstr "Toon het “gerelateerde items”-blok onderaan de detailpagina."
 
+#: includes/Admin/MetaBoxes/AgendaSettings.php:85
+msgctxt "admin"
+msgid "Fill up related items"
+msgstr "Vul gerelateerde items aan"
+
+#: includes/Admin/MetaBoxes/AgendaSettings.php:90
+msgctxt "admin"
+msgid ""
+"When the categories of the event give fewer than three related items, fill "
+"up the block with the most recent other events."
+msgstr ""
+"Wanneer de categorieën van het evenement minder dan drie gerelateerde items "
+"geven, vul het blok dan met de meest recente andere gebeurtenissen."
+
 #: includes/Admin/MetaBoxes/ContactPersonsSettings.php:27
 #: includes/Admin/MetaBoxes/ContactPersonsSettings.php:98
 msgctxt "admin"
@@ -997,7 +1011,7 @@ msgstr "Button hover kleur"
 #: includes/Admin/MetaBoxes/ThemeSettings.php:56
 #: includes/Core/Traits/HasLocalizedSettingsPage.php:73
 #: includes/Core/Traits/HasLocalizedSettingsPage.php:89
-#: includes/PostTypes/Agenda.php:320 includes/PostTypes/Asset.php:833
+#: includes/PostTypes/Agenda.php:331 includes/PostTypes/Asset.php:833
 #: includes/PostTypes/Download.php:179 includes/PostTypes/Faq.php:319
 #: includes/PostTypes/Page.php:170 includes/PostTypes/Vacancy.php:564
 #: languages/_jsx-strings.js:38
@@ -1720,6 +1734,10 @@ msgstr "Sociaal menu"
 msgctxt "admin"
 msgid "Show the social links."
 msgstr "Toon de sociale links."
+
+#: includes/Api/ExportController.php:83
+msgid "This export is not available."
+msgstr "Deze export is niet beschikbaar."
 
 #: includes/Core/PostTypes/Registers.php:311
 #, php-format
@@ -2450,42 +2468,42 @@ msgstr ""
 "Deze plugin moet geconfigureerd worden na activatie. <a href=\"%s\" "
 "target=\"_blank\">Klik hier om de setup in een nieuw tabblad te openen</a>."
 
-#: includes/PostTypes/Agenda.php:42
+#: includes/PostTypes/Agenda.php:43
 msgctxt "CPT slug"
 msgid "agenda"
 msgstr "agenda"
 
-#: includes/PostTypes/Agenda.php:50
+#: includes/PostTypes/Agenda.php:51
 msgctxt "CPT label singular"
 msgid "Event"
 msgstr "Evenement"
 
-#: includes/PostTypes/Agenda.php:58
+#: includes/PostTypes/Agenda.php:59
 msgctxt "CPT label plural"
 msgid "Events"
 msgstr "Evenementen"
 
-#: includes/PostTypes/Agenda.php:324
+#: includes/PostTypes/Agenda.php:335
 msgctxt "admin"
 msgid "Start date"
 msgstr "Start datum"
 
-#: includes/PostTypes/Agenda.php:332
+#: includes/PostTypes/Agenda.php:343
 msgctxt "admin"
 msgid "End date"
 msgstr "Eind datum"
 
-#: includes/PostTypes/Agenda.php:343
+#: includes/PostTypes/Agenda.php:354
 msgctxt "admin"
 msgid "Location Settings"
 msgstr "Locatie instellingen"
 
-#: includes/PostTypes/Agenda.php:348
+#: includes/PostTypes/Agenda.php:359
 msgctxt "admin"
 msgid "Show location"
 msgstr "Toon locatie"
 
-#: includes/PostTypes/Agenda.php:349
+#: includes/PostTypes/Agenda.php:360
 msgctxt "admin"
 msgid "Show location on the single page"
 msgstr "Toon de locatie op de detailpagina"
@@ -3438,34 +3456,34 @@ msgstr ""
 msgid "File does not exists: %s"
 msgstr "Bestand bestaat niet: %s"
 
-#: includes/Services/ExportService.php:210
+#: includes/Services/ExportService.php:209
 msgid "Data"
 msgstr "Gegevens"
 
-#: includes/Services/ExportService.php:300
-#: includes/Services/ExportService.php:515
+#: includes/Services/ExportService.php:299
+#: includes/Services/ExportService.php:516
 msgid "Title"
 msgstr "Titel"
 
-#: includes/Services/ExportService.php:306
+#: includes/Services/ExportService.php:305
 msgid "Description"
 msgstr "Beschrijving"
 
-#: includes/Services/ExportService.php:319
+#: includes/Services/ExportService.php:318
 msgid "Title prefix"
 msgstr "Titel voorvoegsel"
 
-#: includes/Services/ExportService.php:349
-#: includes/Services/ExportService.php:514
+#: includes/Services/ExportService.php:348
+#: includes/Services/ExportService.php:515
 msgid "ID"
 msgstr "ID"
 
-#: includes/Services/ExportService.php:395
-#: includes/Services/ExportService.php:471
+#: includes/Services/ExportService.php:394
+#: includes/Services/ExportService.php:472
 msgid "Selected filters"
 msgstr "Geselecteerde filters"
 
-#: includes/Services/ExportService.php:469
+#: includes/Services/ExportService.php:470
 msgid "Export for"
 msgstr "Export voor"
 
